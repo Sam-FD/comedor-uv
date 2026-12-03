@@ -1,8 +1,7 @@
-package mx.uv.comedor.socket;
+package mx.uv.comedor.config;
 
 import com.corundumstudio.socketio.SocketIOClient;
 import com.corundumstudio.socketio.SocketIOServer;
-import mx.uv.comedor.config.JwtService;
 import mx.uv.comedor.dto.AuthDtos.UsuarioDto;
 import mx.uv.comedor.dto.PedidoDtos.PedidoDto;
 import mx.uv.comedor.model.ConstantesComedor;

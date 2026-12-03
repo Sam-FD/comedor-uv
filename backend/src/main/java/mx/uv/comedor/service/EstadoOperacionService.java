@@ -2,7 +2,7 @@ package mx.uv.comedor.service;
 
 import mx.uv.comedor.model.ConfiguracionOperacion;
 import mx.uv.comedor.repository.ConfiguracionOperacionRepository;
-import mx.uv.comedor.socket.SocketNotificador;
+import mx.uv.comedor.config.SocketNotificador;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

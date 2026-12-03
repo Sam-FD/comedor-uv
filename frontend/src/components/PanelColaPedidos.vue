@@ -247,7 +247,7 @@ import {
   etiquetaTurno,
   formatearHora,
   formatearMoneda
-} from '../../utils/formatos'
+} from '../utils/formatos'
 
 const props = defineProps({
   cola: { type: Array, required: true },

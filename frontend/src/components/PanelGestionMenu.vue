@@ -274,7 +274,7 @@
 
 <script setup>
 import { onMounted, onUnmounted, reactive, ref, watch } from 'vue'
-import { etiquetaTurno, formatearMoneda } from '../../utils/formatos'
+import { etiquetaTurno, formatearMoneda } from '../utils/formatos'
 
 const props = defineProps({
   catalogo: { type: Object, required: true }

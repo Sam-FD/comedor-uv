@@ -89,9 +89,9 @@ import { onMounted, onUnmounted, reactive, ref } from 'vue'
 import api, { extraerMensajeError } from '../services/api'
 import { suscribirEvento, socketConectado } from '../services/socket'
 import { etiquetaEstadoPedido } from '../utils/formatos'
-import PanelColaPedidos from '../components/personal/PanelColaPedidos.vue'
-import PanelGestionMenu from '../components/personal/PanelGestionMenu.vue'
-import PanelHistoricoPedidos from '../components/personal/PanelHistoricoPedidos.vue'
+import PanelColaPedidos from '../components/PanelColaPedidos.vue'
+import PanelGestionMenu from '../components/PanelGestionMenu.vue'
+import PanelHistoricoPedidos from '../components/PanelHistoricoPedidos.vue'
 
 const pestana = ref('cola')
 const cola = ref([])

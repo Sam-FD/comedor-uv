@@ -94,8 +94,8 @@
 </template>
 
 <script setup>
-import ListaPedidosHistorial from '../ListaPedidosHistorial.vue'
-import { formatearMoneda } from '../../utils/formatos'
+import ListaPedidosHistorial from './ListaPedidosHistorial.vue'
+import { formatearMoneda } from '../utils/formatos'
 
 defineProps({
   historico: { type: Object, required: true },

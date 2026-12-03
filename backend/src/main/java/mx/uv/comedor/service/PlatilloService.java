@@ -10,7 +10,7 @@ import mx.uv.comedor.exception.ReglaNegocioException;
 import mx.uv.comedor.model.ConstantesComedor;
 import mx.uv.comedor.model.Platillo;
 import mx.uv.comedor.repository.PlatilloRepository;
-import mx.uv.comedor.socket.SocketNotificador;
+import mx.uv.comedor.config.SocketNotificador;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

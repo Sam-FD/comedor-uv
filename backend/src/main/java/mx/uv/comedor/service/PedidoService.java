@@ -16,7 +16,7 @@ import mx.uv.comedor.model.Usuario;
 import mx.uv.comedor.repository.PedidoRepository;
 import mx.uv.comedor.repository.PlatilloRepository;
 import mx.uv.comedor.repository.UsuarioRepository;
-import mx.uv.comedor.socket.SocketNotificador;
+import mx.uv.comedor.config.SocketNotificador;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

@@ -12,7 +12,7 @@ import mx.uv.comedor.model.Usuario;
 import mx.uv.comedor.repository.PedidoRepository;
 import mx.uv.comedor.repository.PlatilloRepository;
 import mx.uv.comedor.repository.UsuarioRepository;
-import mx.uv.comedor.socket.SocketNotificador;
+import mx.uv.comedor.config.SocketNotificador;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.http.HttpStatus;

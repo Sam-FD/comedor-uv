@@ -1,6 +1,5 @@
-package mx.uv.comedor.scheduler;
+package mx.uv.comedor.service;
 
-import mx.uv.comedor.service.PedidoService;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.scheduling.annotation.Scheduled;
